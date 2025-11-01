@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIC - Ambitious & Innovation Center</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon">AIC</div>
+                <span class="logo-text">Ambitious & Innovation Center</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="poles.html" class="nav-link">Pôles</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="team.html" class="nav-link">Équipe</a>
+                <a href="news.html" class="nav-link">Actualités</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas id="particlesCanvas"></canvas>
+        
+        <div class="hero-content">
+            <div class="hero-logo">
+                <div class="logo-large">AIC</div>
+            </div>
+            
+            <h1 class="hero-title">Ambitious & Innovation Center</h1>
+            
+            <p class="hero-slogan">Discipline. Innovation. Impact.</p>
+            
+            <p class="hero-description">
+                Un centre d'excellence où l'ambition rencontre l'innovation pour créer des solutions technologiques qui transforment le monde
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="poles.html" class="btn btn-primary">
+                    Découvrir nos pôles
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="projects.html" class="btn btn-secondary">
+                    Voir nos projets
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Message Section -->
+    <section class="founder-message">
+        <div class="container">
+            <div class="message-card">
+                <div class="message-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="message-content">
+                    <h3>Message du Fondateur - Hope</h3>
+                    <p class="quote">
+                        "Chez AIC, nous croyons que l'excellence naît de la discipline, de l'ambition collective et de l'innovation constante. Chaque membre de notre communauté est un acteur du changement, engagé à repousser les limites de la technologie pour créer un impact positif et durable. Ensemble, nous bâtissons l'avenir."
+                    </p>
+                    <p class="author">- Hope, Fondateur & Directeur AIC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Notre Mission</h3>
+                    <p>Former et accompagner les talents technologiques pour résoudre les défis de demain à travers l'innovation collaborative</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Notre Vision</h3>
+                    <p>Devenir un hub d'innovation technologique reconnu mondialement, où discipline et créativité convergent</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Nos Valeurs</h3>
+                    <p>Excellence, discipline, collaboration, innovation, intégrité et impact social positif</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">AIC</div>
+                        <span>AIC</span>
+                    </div>
+                    <p>Discipline. Innovation. Impact.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="poles.html">Pôles</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="team.html">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="news.html">Blog</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ambitious & Innovation Center. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/particles.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

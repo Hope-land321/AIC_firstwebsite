@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Pôles - AIC</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/poles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Ambitious & Innovation Center</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="poles.html" class="nav-link active">Pôles</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="team.html" class="nav-link">Équipe</a>
+                <a href="news.html" class="nav-link">Actualités</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Pôles Techniques</h1>
+            <p>Cinq domaines d'expertise où nos équipes développent des compétences de pointe</p>
+        </div>
+    </section>
+
+    <!-- Pôles Grid -->
+    <section class="poles-section">
+        <div class="container">
+            <div class="poles-grid">
+                <!-- Pôle Intelligence Artificielle -->
+                <div class="pole-card" data-pole="ia">
+                    <div class="pole-icon gradient-blue">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Intelligence Artificielle</h3>
+                    <p class="pole-description">
+                        Développement de modèles ML/DL, traitement du langage naturel et vision par ordinateur pour créer des systèmes intelligents.
+                    </p>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+                        <p>Créer des solutions IA innovantes pour résoudre des problèmes complexes et améliorer l'expérience utilisateur à travers l'automatisation intelligente.</p>
+                    </div>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-project-diagram"></i> Projets en cours</h4>
+                        <ul class="projects-list">
+                            <li><i class="fas fa-check-circle"></i> Chatbot multilingue avec NLP</li>
+                            <li><i class="fas fa-check-circle"></i> Système de détection de fraude</li>
+                            <li><i class="fas fa-check-circle"></i> Assistant virtuel personnalisé</li>
+                            <li><i class="fas fa-check-circle"></i> Reconnaissance d'objets en temps réel</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pole-stats">
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Membres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-join">Rejoindre ce pôle</button>
+                </div>
+
+                <!-- Pôle Cybersécurité -->
+                <div class="pole-card" data-pole="cyber">
+                    <div class="pole-icon gradient-red">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersécurité</h3>
+                    <p class="pole-description">
+                        Audit de sécurité, pentesting, forensics et protection des infrastructures contre les cybermenaces.
+                    </p>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+                        <p>Renforcer la sécurité numérique et former aux meilleures pratiques pour protéger les systèmes et données sensibles.</p>
+                    </div>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-project-diagram"></i> Projets en cours</h4>
+                        <ul class="projects-list">
+                            <li><i class="fas fa-check-circle"></i> Outil d'analyse de vulnérabilités</li>
+                            <li><i class="fas fa-check-circle"></i> Plateforme CTF (Capture The Flag)</li>
+                            <li><i class="fas fa-check-circle"></i> SOC Dashboard pour monitoring</li>
+                            <li><i class="fas fa-check-circle"></i> Scanner réseau automatisé</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pole-stats">
+                        <div class="stat">
+                            <span class="stat-number">10</span>
+                            <span class="stat-label">Membres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">6</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-join">Rejoindre ce pôle</button>
+                </div>
+
+                <!-- Pôle Développement Web -->
+                <div class="pole-card" data-pole="web">
+                    <div class="pole-icon gradient-green">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p class="pole-description">
+                        Création d'applications web modernes, responsive et performantes avec les dernières technologies.
+                    </p>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+                        <p>Créer des expériences web exceptionnelles et scalables qui répondent aux besoins des utilisateurs modernes.</p>
+                    </div>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-project-diagram"></i> Projets en cours</h4>
+                        <ul class="projects-list">
+                            <li><i class="fas fa-check-circle"></i> Plateforme e-commerce complète</li>
+                            <li><i class="fas fa-check-circle"></i> Dashboard analytics temps réel</li>
+                            <li><i class="fas fa-check-circle"></i> Portfolio dynamique interactif</li>
+                            <li><i class="fas fa-check-circle"></i> Application de gestion de tâches</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pole-stats">
+                        <div class="stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Membres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-join">Rejoindre ce pôle</button>
+                </div>
+
+                <!-- Pôle Électronique & Robotique -->
+                <div class="pole-card" data-pole="elec">
+                    <div class="pole-icon gradient-yellow">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Électronique & Robotique</h3>
+                    <p class="pole-description">
+                        Conception de systèmes embarqués, robots intelligents et solutions IoT innovantes.
+                    </p>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+                        <p>Innover dans l'IoT et l'automatisation intelligente pour créer des systèmes physiques connectés et autonomes.</p>
+                    </div>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-project-diagram"></i> Projets en cours</h4>
+                        <ul class="projects-list">
+                            <li><i class="fas fa-check-circle"></i> Robot autonome de navigation</li>
+                            <li><i class="fas fa-check-circle"></i> Système domotique intelligent</li>
+                            <li><i class="fas fa-check-circle"></i> Drone de surveillance</li>
+                            <li><i class="fas fa-check-circle"></i> Capteurs IoT environnementaux</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pole-stats">
+                        <div class="stat">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Membres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-join">Rejoindre ce pôle</button>
+                </div>
+
+                <!-- Pôle Informatique & Systèmes -->
+                <div class="pole-card" data-pole="sys">
+                    <div class="pole-icon gradient-purple">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Informatique & Systèmes</h3>
+                    <p class="pole-description">
+                        Architecture système, cloud computing, DevOps et optimisation d'infrastructures.
+                    </p>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-bullseye"></i> Objectifs</h4>
+                        <p>Optimiser les infrastructures et automatiser les déploiements pour des systèmes fiables et performants.</p>
+                    </div>
+                    
+                    <div class="pole-section">
+                        <h4><i class="fas fa-project-diagram"></i> Projets en cours</h4>
+                        <ul class="projects-list">
+                            <li><i class="fas fa-check-circle"></i> Pipeline CI/CD automatisé</li>
+                            <li><i class="fas fa-check-circle"></i> Migration cloud AWS/Azure</li>
+                            <li><i class="fas fa-check-circle"></i> Système de monitoring avancé</li>
+                            <li><i class="fas fa-check-circle"></i> Infrastructure as Code (Terraform)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pole-stats">
+                        <div class="stat">
+                            <span class="stat-number">7</span>
+                            <span class="stat-label">Membres</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-join">Rejoindre ce pôle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à rejoindre l'innovation ?</h2>
+                <p>Choisissez votre pôle et commencez à construire l'avenir avec nous</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Nous contacter
+                    </a>
+                    <a href="projects.html" class="btn btn-secondary">
+                        <i class="fas fa-folder-open"></i>
+                        Voir nos projets
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon"></div>
+                        <span>AIC</span>
+                    </div>
+                    <p>Discipline. Innovation. Impact.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="poles.html">Pôles</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="team.html">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="news.html">Blog</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ambitious & Innovation Center. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
