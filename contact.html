@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AIC</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Ambitious & Innovation Center</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="poles.html" class="nav-link">Pôles</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="team.html" class="nav-link">Équipe</a>
+                <a href="news.html" class="nav-link">Actualités</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Une question ? Un projet ? N'hésitez pas à nous contacter</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Formulaire de contact -->
+                <div class="contact-form-wrapper">
+                    <h2>Envoyez-nous un message</h2>
+                    <p class="form-subtitle">Remplissez le formulaire et nous vous répondrons dans les plus brefs délais</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i>
+                                Nom complet
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                placeholder="Votre nom"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="votre.email@example.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i>
+                                Sujet
+                            </label>
+                            <input 
+                                type="text" 
+                                id="subject" 
+                                name="subject" 
+                                placeholder="Objet de votre message"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment-dots"></i>
+                                Message
+                            </label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                placeholder="Votre message..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Informations de contact -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-card card-email">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>contact@aic-center.org</p>
+                        <p>info@aic-center.org</p>
+                        <a href="mailto:contact@aic-center.org" class="info-link">
+                            Nous écrire <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-info-card card-location">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Localisation</h3>
+                        <p>Abidjan, Côte d'Ivoire</p>
+                        <p>Afrique de l'Ouest</p>
+                        <a href="#" class="info-link">
+                            Voir sur la carte <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-info-card card-phone">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Téléphone</h3>
+                        <p>+225 XX XX XX XX XX</p>
+                        <p>Lun - Ven : 9h - 18h</p>
+                        <a href="tel:+225XXXXXXXXX" class="info-link">
+                            Appeler maintenant <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="contact-info-card card-social">
+                        <div class="info-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>Suivez-nous</h3>
+                        <p>Rejoignez notre communauté</p>
+                        <div class="social-grid">
+                            <a href="#" class="social-btn github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-btn linkedin">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-btn youtube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="social-btn instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-btn discord">
+                                <i class="fab fa-discord"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <div class="faq-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Comment rejoindre AIC ?</h3>
+                    <p>Envoyez-nous votre candidature via le formulaire ci-dessus en précisant vos compétences et le pôle qui vous intéresse.</p>
+                </div>
+
+                <div class="faq-card">
+                    <div class="faq-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Proposez-vous des formations ?</h3>
+                    <p>Oui, nous organisons régulièrement des workshops et formations dans nos différents pôles techniques.</p>
+                </div>
+
+                <div class="faq-card">
+                    <div class="faq-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Partenariats possibles ?</h3>
+                    <p>Nous sommes ouverts aux partenariats avec entreprises et institutions. Contactez-nous pour en discuter.</p>
+                </div>
+
+                <div class="faq-card">
+                    <div class="faq-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Participez-vous à des hackathons ?</h3>
+                    <p>Absolument ! Nous participons régulièrement à des compétitions nationales et internationales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon"></div>
+                        <span>AIC</span>
+                    </div>
+                    <p>Discipline. Innovation. Impact.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="poles.html">Pôles</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="team.html">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="news.html">Blog</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ambitious & Innovation Center. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

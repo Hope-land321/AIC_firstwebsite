@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Projets - AIC</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Ambitious & Innovation Center</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="poles.html" class="nav-link">Pôles</a>
+                <a href="projects.html" class="nav-link active">Projets</a>
+                <a href="team.html" class="nav-link">Équipe</a>
+                <a href="news.html" class="nav-link">Actualités</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Projets</h1>
+            <p>Découvrez les innovations développées par nos équipes</p>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher un projet...">
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="category-btn active" data-category="all">
+                    <i class="fas fa-th"></i> Tous
+                </button>
+                <button class="category-btn" data-category="ia">
+                    <i class="fas fa-brain"></i> IA
+                </button>
+                <button class="category-btn" data-category="cyber">
+                    <i class="fas fa-shield-alt"></i> Cybersécurité
+                </button>
+                <button class="category-btn" data-category="web">
+                    <i class="fas fa-code"></i> Web
+                </button>
+                <button class="category-btn" data-category="elec">
+                    <i class="fas fa-robot"></i> Électronique
+                </button>
+                <button class="category-btn" data-category="sys">
+                    <i class="fas fa-server"></i> Systèmes
+                </button>
+            </div>
+            
+            <button class="btn-submit-project">
+                <i class="fas fa-plus-circle"></i>
+                Soumettre un projet
+            </button>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projet 1 -->
+                <div class="project-card" data-category="ia">
+                    <div class="project-badge badge-ia">Intelligence Artificielle</div>
+                    <div class="project-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Assistant Pro</h3>
+                    <p class="project-description">
+                        Assistant intelligent multilingue avec NLP avancé capable de comprendre et répondre en contexte
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">NLP</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card" data-category="cyber">
+                    <div class="project-badge badge-cyber">Cybersécurité</div>
+                    <div class="project-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>SecureNet Scanner</h3>
+                    <p class="project-description">
+                        Outil de détection de vulnérabilités réseau avec rapport automatisé et recommandations
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Nmap</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-badge badge-web">Développement Web</div>
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>EduPlatform</h3>
+                    <p class="project-description">
+                        Plateforme d'apprentissage en ligne interactive avec suivi de progression et gamification
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="project-card" data-category="elec">
+                    <div class="project-badge badge-elec">Électronique</div>
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>SmartHome Hub</h3>
+                    <p class="project-description">
+                        Centre de contrôle domotique intelligent avec commande vocale et automatisations
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Arduino</span>
+                        <span class="tech-tag">IoT</span>
+                        <span class="tech-tag">ESP32</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 5 -->
+                <div class="project-card" data-category="sys">
+                    <div class="project-badge badge-sys">Systèmes</div>
+                    <div class="project-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>CloudOps Manager</h3>
+                    <p class="project-description">
+                        Gestionnaire d'infrastructure cloud avec monitoring temps réel et alertes intelligentes
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">AWS</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 6 -->
+                <div class="project-card" data-category="ia">
+                    <div class="project-badge badge-ia">Intelligence Artificielle</div>
+                    <div class="project-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Vision Detector</h3>
+                    <p class="project-description">
+                        Système de reconnaissance d'objets en temps réel avec deep learning et analyse prédictive
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">YOLO</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 7 -->
+                <div class="project-card" data-category="cyber">
+                    <div class="project-badge badge-cyber">Cybersécurité</div>
+                    <div class="project-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>CryptoVault</h3>
+                    <p class="project-description">
+                        Gestionnaire de mots de passe avec chiffrement end-to-end et authentification biométrique
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Encryption</span>
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">SQLite</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 8 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-badge badge-web">Développement Web</div>
+                    <div class="project-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-Commerce Pro</h3>
+                    <p class="project-description">
+                        Plateforme e-commerce complète avec paiement sécurisé, gestion stock et analytics
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Stripe</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projet 9 -->
+                <div class="project-card" data-category="elec">
+                    <div class="project-badge badge-elec">Électronique</div>
+                    <div class="project-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>AutoBot Navigator</h3>
+                    <p class="project-description">
+                        Robot autonome de navigation avec évitement d'obstacles et cartographie SLAM
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Raspberry Pi</span>
+                        <span class="tech-tag">ROS</span>
+                        <span class="tech-tag">LIDAR</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Démo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>Aucun projet trouvé</h3>
+                <p>Essayez une autre recherche ou catégorie</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon"></div>
+                        <span>AIC</span>
+                    </div>
+                    <p>Discipline. Innovation. Impact.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="poles.html">Pôles</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="team.html">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="news.html">Blog</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ambitious & Innovation Center. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

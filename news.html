@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités - AIC</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="window.location.href='index.html'">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Ambitious & Innovation Center</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="poles.html" class="nav-link">Pôles</a>
+                <a href="projects.html" class="nav-link">Projets</a>
+                <a href="team.html" class="nav-link">Équipe</a>
+                <a href="news.html" class="nav-link active">Actualités</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Actualités & Blog</h1>
+            <p>Suivez nos dernières réalisations, événements et annonces</p>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="news-section">
+        <div class="container">
+            <div class="news-grid">
+                <!-- Article Featured -->
+                <article class="news-card featured">
+                    <div class="news-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-success">Succès</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 15 Octobre 2025</span>
+                            <span><i class="far fa-user"></i> Hope</span>
+                            <span><i class="far fa-eye"></i> 1.2K vues</span>
+                        </div>
+                        <h2>AIC remporte le Hackathon National 2025</h2>
+                        <p>
+                            Notre équipe d'Intelligence Artificielle a brillamment remporté la première place du Hackathon National 2025 avec un projet innovant de diagnostic médical assisté par IA. Le jury a particulièrement apprécié l'approche technique et l'impact social du projet.
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire l'article complet <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="news-card">
+                    <div class="news-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-announce">Annonce</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 02 Novembre 2025</span>
+                            <span><i class="far fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3>Nouveau pôle Blockchain lancé</h3>
+                        <p>
+                            AIC étend ses domaines d'expertise avec le lancement d'un nouveau pôle dédié aux technologies Blockchain et Web3...
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire plus <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="news-card">
+                    <div class="news-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-training">Formation</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 20 Septembre 2025</span>
+                            <span><i class="far fa-clock"></i> 3 min</span>
+                        </div>
+                        <h3>Formation intensive Cybersécurité</h3>
+                        <p>
+                            Programme de 8 semaines pour former les futurs experts en sécurité informatique avec certification...
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire plus <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="news-card">
+                    <div class="news-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-event">Événement</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 10 Septembre 2025</span>
+                            <span><i class="far fa-clock"></i> 4 min</span>
+                        </div>
+                        <h3>Meetup Tech : IA et Éthique</h3>
+                        <p>
+                            Retour sur notre premier meetup tech qui a réuni plus de 100 participants pour discuter de l'éthique en IA...
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire plus <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="news-card">
+                    <div class="news-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-announce">Partenariat</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 25 Août 2025</span>
+                            <span><i class="far fa-clock"></i> 6 min</span>
+                        </div>
+                        <h3>Partenariat avec Tech Giants</h3>
+                        <p>
+                            AIC signe un partenariat stratégique avec plusieurs entreprises tech pour accélérer l'innovation...
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire plus <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="news-card">
+                    <div class="news-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <div class="news-image-overlay">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                    </div>
+                    <div class="news-badge badge-success">Succès</div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="far fa-calendar"></i> 15 Août 2025</span>
+                            <span><i class="far fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3>Prix de l'Innovation Technologique</h3>
+                        <p>
+                            Notre projet SmartHome Hub remporte le prix de l'innovation technologique au salon Tech Africa 2025...
+                        </p>
+                        <a href="#" class="read-more">
+                            Lire plus <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <h2>Restez informé</h2>
+                <p>Inscrivez-vous à notre newsletter pour recevoir nos dernières actualités</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre adresse email" required>
+                    <button type="submit">
+                        <i class="fas fa-paper-plane"></i>
+                        S'inscrire
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon"></div>
+                        <span>AIC</span>
+                    </div>
+                    <p>Discipline. Innovation. Impact.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="poles.html">Pôles</a></li>
+                        <li><a href="projects.html">Projets</a></li>
+                        <li><a href="team.html">Équipe</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="news.html">Blog</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ambitious & Innovation Center. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
